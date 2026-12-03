@@ -29,7 +29,7 @@ setup(
     long_description=long_description,
     long_description_content_type="text/markdown",
     author="Sebastien Rousseau",
-    author_email="sebastian.rousseau@gmail.com",
+    author_email="sebastienrousseau@users.noreply.github.com",
     url="https://github.com/sebastienrousseau/audiotextpro",
     license="Apache Software License",
     classifiers=[
