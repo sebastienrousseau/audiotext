@@ -2,7 +2,7 @@
 name = "audiotextpro"
 version = "0.0.1"
 description = "A Python module for interacting with the AssemblyAI API for audio transcription."
-authors = ["Sebastien Rousseau <sebastian.rousseau@gmail.com>"]
+authors = ["Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"]
 license = "Apache Software License"
 readme = "README.md"
 repository = "https://github.com/sebastienrousseau/audiotextpro"
